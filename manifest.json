@@ -1,0 +1,24 @@
+{
+    "name": "TeamBitionExt",
+    "version": "0.0.0.1",
+    "manifest_version": 3,
+    "description": "复制任务标题",
+    "icons": {
+        "128": "icons/icon128x128.png"
+    },
+    "action": {
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.teambition.com/*"
+            ],
+            "js": [
+                "content-scripts/content.js"
+            ]
+        }
+    ],
+    "permissions": [
+        "clipboardWrite"
+    ]
+}
